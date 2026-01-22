@@ -96,7 +96,7 @@ addiert ihr Argument.
  \rput(0.3,2.2){$\varphi_2$}
  \rput(3.2,0.2){$\varphi_1$}
  \rput(-3,3){$\varphi_1+\varphi_2$}
- \rput(-5,3.3){$r_1+r_2$}
+ \rput(-5,3.3){$r_1\cdot r_2$}
  \rput(5.7,-0.26){$\Re z$}
  \rput(-0.36,5.7){$\Im z$}
  \end{pspicture}
@@ -128,7 +128,7 @@ Es gelten die Rechenregeln
 Die Division von komplexen Zahlen erfolgt am einfachsten mit folgendem Trick
 \begin{align*}
 \frac{z_1}{z_2} = \frac{x + iy}{u + iv} = \frac{z_1 \cdot \bar{z_2}}{|z_2|^2} =
-\frac {(x + iy)(u + iv)}{u^2 + v^2} = \frac{xu + yv + i(xv+yu)}{u^2+v^2}
+\frac {(x + iy)(u - iv)}{u^2 + v^2} = \frac{xu + yv + i(yu - xv)}{u^2+v^2}
 \end{align*}
 \end{Bemerkung}
 
@@ -142,7 +142,7 @@ f(z) = z^2 = (x + iy)^2  = x^2 - y^2 + 2ixy
 Die Ableitung von komplexen Funktionen folgt analog zur Ableitung reeller
 Funktionen
 \begin{equation}
-\frac{d}{dz}f(z)=\lim \limits_{\delta z \to 0} \frac{f(z+\Delta z) -
+\frac{d}{dz}f(z)=\lim \limits_{\Delta z \to 0} \frac{f(z+\Delta z) -
 f(z)}{\Delta z}
 \end{equation}
 \begin{Bemerkung}
@@ -161,8 +161,8 @@ differenzierbar}
 \begin{Definition}[Exponentialfunktion]
 Die exponential Funktion $\exp(z)$ ist definiert mittels der Potenzreihe
 \begin{equation}
-\exp(z) = \sum \limits_{n = 0}^\infty {1 + z +
-\frac{z^2}{2} + \frac{z^3}{3!} + \frac{z^4}{4!} + \ldots}
+\exp(z) = \sum \limits_{n = 0}^\infty \frac{z^n}{n!} = 1 + z +
+\frac{z^2}{2!} + \frac{z^3}{3!} + \frac{z^4}{4!} + \ldots
 \end{equation}
 \end{Definition}
 
@@ -254,8 +254,8 @@ Aus der Definition von $\exp(i\varphi)$ folgt
 \begin{align}
 e^{i\varphi} = \sum \limits_{n=0}^\infty \frac{(i\varphi)^n}{n!} =
 \underbrace{\sum \limits_{k=0}^\infty \frac{(-1)^k}{(2k)!}
-\varphi^{2n}}_{\cos{\varphi}} + i \underbrace{\sum
-\limits_{l=0}^\infty \frac{(-1)^l}{(2l+1)!} \varphi^{2\ln+1}}_{\sin{\varphi}}.
+\varphi^{2k}}_{\cos{\varphi}} + i \underbrace{\sum
+\limits_{l=0}^\infty \frac{(-1)^l}{(2l+1)!} \varphi^{2l+1}}_{\sin{\varphi}}.
 \end{align}
 Daraus ergeben sich die Relationen
 \begin{align*}
