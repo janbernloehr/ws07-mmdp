@@ -94,7 +94,7 @@ $x_i = \xi_i$, so gilt für die Summe
 \begin{align*}
  S &= \sum \limits_{k=1}^{n} \Delta x \cdot k \cdot \Delta x = b^2 \frac{1}{n^2} \sum \limits_{k=1}^{n} k \\ &= b^2 \frac{1}{n^2} \frac{n(n+1)}{2} = \frac{b^2}{2} \frac{n+1}{n}
 \end{align*}
-Den Grenzwert $\Delta x \to c$ erhalten wir somit für $n \to \infty$ und das Integral wird zu
+Den Grenzwert $\Delta x \to 0$ erhalten wir somit für $n \to \infty$ und das Integral wird zu
 \begin{align*}
  I = \int \limits_{a}^{b} \dx x = \lim \limits_{n\to\infty} \frac{b^2}{2} \frac{n+1}{n} = \frac{b^2}{2}
 \end{align*}
@@ -105,7 +105,7 @@ Den Grenzwert $\Delta x \to c$ erhalten wir somit für $n \to \infty$ und das In
 Jedes Integral kann geschrieben werden als
 \begin{align}
 \int \limits_{a}^{b} f(x) = \lim \limits_{n\to \infty} \sum \limits_{i = 1}^{n}
-f(x_i)\Delta x,\quad \text{ mit } \Delta x = \frac{b-a}{n} f(x_i)\Delta x.
+f(x_i)\Delta x,\quad \text{ mit } \Delta x = \frac{b-a}{n}.
 \end{align}
 \end{Bemerkung}
 Das Integral hat folgende Eigenschaften
@@ -113,7 +113,7 @@ Das Integral hat folgende Eigenschaften
  \item $\int \limits_{a}^{b} \dx 0 = 0$
  \item $\int \limits_{a}^{a} \dx f(x) = 0$
  \item $\int \limits_{a}^{c} \dx f(x) = \int \limits_{a}^{b} \dx f(x) + \int \limits_{b}^{c} \dx f(x)$
- \item $\int \limits_{a}^{b} \dx [f(x) + g(x)] = \int \limits_{a}^{b} \dx f(x) = \int \limits_{a}^{b} \dx g(x)$
+ \item $\int \limits_{a}^{b} \dx [f(x) + g(x)] = \int \limits_{a}^{b} \dx f(x) + \int \limits_{a}^{b} \dx g(x)$
  \item $\int \limits_{a}^{\infty} \dx f(x) = \lim \limits_{b\to\infty} \int \limits_{a}^{b} \dx f(x)$
 \end{itemize}
 Falls $a < b$, so definiert man
